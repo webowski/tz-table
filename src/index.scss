@@ -1,0 +1,76 @@
+:root {
+	--color-success: hsl(150, 91%, 40%);
+	--color-danger: hsl(356, 77%, 57%);
+	--color-major: hsl(240, 7%, 35%);
+	--color-minor: hsl(240, 7%, 47%);
+	--color-bg: hsl(0, 0%, 100%);
+	--color-bg-info: hsl(210, 100%, 96%);
+	--color-bg-success: hsl(120, 62%, 92%);
+	--color-bg-danger: hsl(0, 94%, 93%);
+	--color-cell-bg: hsl(0, 0%, 96%);
+	--color-cell-bg-selected: hsl(0, 0%, 91%);
+	--text-sm: .75rem;
+
+	font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	font-weight: 400;
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: auto;
+	-moz-osx-font-smoothing: auto;
+
+	background-color: hsl(0, 0%, 100%);
+}
+
+*,
+*:before,
+*:after {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-text-size-adjust: none;
+	font-size: 16px;
+}
+
+body {
+	margin: 0;
+	display: flex;
+	place-items: center;
+	min-width: 22.5rem;
+	min-height: 100svh;
+	color: var(--color-major);
+	font-size: 1rem;
+	line-height: 1.5;
+	cursor: default;
+}
+
+a {
+	font-weight: 500;
+	color: #646cff;
+	text-decoration: inherit;
+}
+
+a:hover {
+	color: #747bff;
+}
+
+button {
+	border-radius: 8px;
+	border: 1px solid transparent;
+	padding: 0.6em 1.2em;
+	font-size: 1em;
+	font-weight: 500;
+	font-family: inherit;
+	background-color: hsl(0, 0%, 98%);
+	cursor: pointer;
+	transition: border-color 0.25s;
+}
+
+button:hover {
+	border-color: #646cff;
+}
+
+button:focus,
+button:focus-visible {
+	outline: 4px auto -webkit-focus-ring-color;
+}

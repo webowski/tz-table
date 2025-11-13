@@ -1,0 +1,111 @@
+#root {
+	max-width: 1280px;
+	margin: 0 auto;
+	padding: 4rem;
+	text-align: center;
+}
+
+.Table {
+	--gap: .5rem;
+	width:100%;
+	border-collapse: separate;
+	border-spacing: 4px;
+	border-radius: 6px;
+	overflow: hidden;
+}
+
+.Table__row {
+	align-items:center;
+	gap: var(--gap);
+	padding:0;
+}
+
+tbody .Table__row {
+	cursor: pointer;
+}
+
+.Table__cell {
+	vertical-align:middle;
+	padding: .625rem 1.25rem;
+	background-color: var(--color-cell-bg);
+	transition: background-color .12s ease, color .12s ease;
+	border-radius: .25rem;
+}
+
+th.Table__cell {
+	text-align: start;
+	color: var(--color-minor);
+
+	&.-inner {
+		padding-left: 2.25rem;
+	}
+}
+
+td.Table__cell {
+	text-align:right;
+}
+
+thead th.Table__cell {
+	text-align:center;
+}
+
+.Table__row:where(.is-selected)  th.Table__cell {
+	background-color: var(--color-cell-bg-selected);
+}
+
+tbody .Table__row:not(.is-selected):hover .Table__cell {
+	background-color: hsl(60, 98%, 74%);
+	transition: none;
+}
+
+
+tr.Table__row.-chart {
+	padding:22px 16px;
+	cursor: default;
+
+	.Table__cell {
+		background-color: transparent;
+	}
+
+	&:hover .Table__cell {
+		background-color: transparent;
+	}
+}
+
+.recharts-wrapper svg:focus,
+.recharts-wrapper svg:focus-visible {
+	outline: none;
+}
+
+.Badge {
+	display: inline-block;
+	min-width: 2rem;
+	margin-left: .75rem;
+	text-align: end;
+	border-radius: .25rem;
+	font-weight: 600;
+}
+
+.text-success {
+	color: var(--color-success);
+}
+
+.text-danger {
+	color: var(--color-danger);
+}
+
+.text-info {
+	color: var(--color-info);
+}
+
+.bg-success {
+	background-color: var(--color-bg-success);
+}
+
+.bg-danger {
+	background-color: var(--color-bg-danger);
+}
+
+.bg-info {
+	background-color: var(--color-bg-info);
+}
